@@ -1,0 +1,211 @@
+{
+  "podcast_episodio": {
+    "nombre": "Episodio de Podcast",
+    "audiencia": "publico_general",
+    "duracion_objetivo": "08:00 - 15:00",
+    "estilo_narrativo_sugerido": "dialogo_podcast",
+    "tono_voz_sugerido": "conversacional_cercano",
+    "bloques": [
+      {
+        "id": "gancho",
+        "titulo": "Gancho inicial y pregunta central",
+        "objetivo": "Captar la atención planteando una duda real y cotidiana sin exageraciones."
+      },
+      {
+        "id": "contexto",
+        "titulo": "Contexto y marco de realidad",
+        "objetivo": "Aclarar de qué se habla, qué mitos existen y por qué importa informarse."
+      },
+      {
+        "id": "nucleo_1",
+        "titulo": "Bloque central 1: Qué se sabe",
+        "objetivo": "Explicar fundamentos anatómicos, técnicos o conceptuales con lenguaje claro."
+      },
+      {
+        "id": "nucleo_2",
+        "titulo": "Bloque central 2: Riesgos y variabilidad",
+        "objetivo": "Detallar complicaciones posibles, factores individuales y límites reales."
+      },
+      {
+        "id": "nucleo_3",
+        "titulo": "Bloque central 3: Criterios de decisión",
+        "objetivo": "Dar pautas concretas sobre cuándo esperar, consultar o decir no."
+      },
+      {
+        "id": "veracidad",
+        "titulo": "Veracidad y alternativa de no actuar",
+        "objetivo": "Recordar la opción de no intervenir y aclarar la naturaleza orientativa."
+      },
+      {
+        "id": "cierre",
+        "titulo": "Cierre y reflexión final",
+        "objetivo": "Sintetizar la idea clave y dejar una pregunta abierta para la audiencia."
+      }
+    ]
+  },
+  "historia_real": {
+    "nombre": "Historia Real o Crónica",
+    "audiencia": "publico_general",
+    "duracion_objetivo": "04:00 - 08:00",
+    "estilo_narrativo_sugerido": "drama_cinematografico",
+    "tono_voz_sugerido": "dramatico_intenso",
+    "bloques": [
+      {
+        "id": "escena_inicial",
+        "titulo": "Escena inicial",
+        "objetivo": "Situar al oyente en un momento concreto, sensorial y humano."
+      },
+      {
+        "id": "detonante",
+        "titulo": "Detonante",
+        "objetivo": "Introducir el hecho, decisión o dilema que rompe la rutina."
+      },
+      {
+        "id": "conflicto",
+        "titulo": "Desarrollo del conflicto",
+        "objetivo": "Mostrar las fuerzas en tensión, la duda y el peso de las consecuencias."
+      },
+      {
+        "id": "quiebre",
+        "titulo": "Punto de quiebre",
+        "objetivo": "Revelar el instante decisivo donde cambia el rumbo de la historia."
+      },
+      {
+        "id": "reflexion",
+        "titulo": "Reflexión final",
+        "objetivo": "Extraer la enseñanza profunda sin caer en discursos grandilocuentes."
+      }
+    ]
+  },
+  "clase_docente": {
+    "nombre": "Clase Docente o Cápsula Académica",
+    "audiencia": "medicos",
+    "duracion_objetivo": "06:00 - 12:00",
+    "estilo_narrativo_sugerido": "documental_clinico",
+    "tono_voz_sugerido": "docente_quirurgico",
+    "bloques": [
+      {
+        "id": "objetivo",
+        "titulo": "Objetivo clínico",
+        "objetivo": "Definir exactamente qué criterio o competencia se va a precisar."
+      },
+      {
+        "id": "fundamento",
+        "titulo": "Fundamento anatómico y técnico",
+        "objetivo": "Revisar planos, referencias anatómicas e indicadores objetivos."
+      },
+      {
+        "id": "clasificacion",
+        "titulo": "Clasificación y toma de decisiones",
+        "objetivo": "Estructurar grados, escenarios y umbrales de seguridad."
+      },
+      {
+        "id": "errores",
+        "titulo": "Errores frecuentes y prevención",
+        "objetivo": "Identificar fallas evitables y señales tempranas de alerta."
+      },
+      {
+        "id": "resumen",
+        "titulo": "Síntesis práctica",
+        "objetivo": "Recapitular tres reglas aplicables en consulta o planificación."
+      }
+    ]
+  },
+  "capsula_60s": {
+    "nombre": "Cápsula Breve (60 segundos)",
+    "audiencia": "publico_general",
+    "duracion_objetivo": "00:45 - 01:00",
+    "estilo_narrativo_sugerido": "microhistoria_reel",
+    "tono_voz_sugerido": "dramatico_intenso",
+    "bloques": [
+      {
+        "id": "gancho_5s",
+        "titulo": "Gancho (5s)",
+        "objetivo": "Frase breve que cuestiona una creencia común en el primer segundo."
+      },
+      {
+        "id": "idea_35s",
+        "titulo": "Idea central (35s)",
+        "objetivo": "Explicar el mecanismo o dato esencial en dos oraciones claras."
+      },
+      {
+        "id": "matiz_15s",
+        "titulo": "Matiz y realidad (15s)",
+        "objetivo": "Marcar qué no garantiza el procedimiento o en qué casos no aplica."
+      },
+      {
+        "id": "cierre_5s",
+        "titulo": "Pregunta de cierre (5s)",
+        "objetivo": "Invitar a investigar con criterio antes de decidir."
+      }
+    ]
+  },
+  "ensayo_profundo": {
+    "nombre": "Ensayo Profundo",
+    "audiencia": "publico_general",
+    "duracion_objetivo": "07:00 - 14:00",
+    "estilo_narrativo_sugerido": "epico_mitologico",
+    "tono_voz_sugerido": "epico_reflexivo",
+    "bloques": [
+      {
+        "id": "tesis",
+        "titulo": "Tesis de partida",
+        "objetivo": "Formular la premisa cultural, científica o ética que vertebra el ensayo."
+      },
+      {
+        "id": "antitesis",
+        "titulo": "Antítesis y mito común",
+        "objetivo": "Desarmar la simplificación comercial o el sesgo dominante."
+      },
+      {
+        "id": "evidencia",
+        "titulo": "Evidencia y experiencia",
+        "objetivo": "Sostener el argumento con hechos verificables, límites y estadísticas."
+      },
+      {
+        "id": "humanidad",
+        "titulo": "Implicaciones humanas",
+        "objetivo": "Conectar la técnica con la responsabilidad, el miedo y la expectativa real."
+      },
+      {
+        "id": "epilogo",
+        "titulo": "Epílogo",
+        "objetivo": "Cerrar con una imagen memorable que invite a pensar con calma."
+      }
+    ]
+  },
+  "guion_debate": {
+    "nombre": "Guion de Debate y Contraste",
+    "audiencia": "publico_general",
+    "duracion_objetivo": "06:00 - 10:00",
+    "estilo_narrativo_sugerido": "satira_critica",
+    "tono_voz_sugerido": "satirico_ironico",
+    "bloques": [
+      {
+        "id": "planteamiento",
+        "titulo": "Planteamiento del dilema",
+        "objetivo": "Presentar la controversia sin caricaturizar ninguna postura."
+      },
+      {
+        "id": "postura_a",
+        "titulo": "Postura A: La promesa o tendencia",
+        "objetivo": "Exponer qué sostiene el discurso optimista o comercial."
+      },
+      {
+        "id": "postura_b",
+        "titulo": "Postura B: La evidencia y el límite",
+        "objetivo": "Confrontar con biología, tiempos de recuperación y complicaciones."
+      },
+      {
+        "id": "contraste",
+        "titulo": "Contraste técnico",
+        "objetivo": "Comparar escenarios reales donde un enfoque falla y otro protege."
+      },
+      {
+        "id": "sintesis",
+        "titulo": "Síntesis crítica",
+        "objetivo": "Dejar al oyente herramientas para distinguir criterio médico de marketing."
+      }
+    ]
+  }
+}

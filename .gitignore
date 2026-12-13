@@ -1,1 +1,9 @@
 .env
+__pycache__/
+*.pyc
+.DS_Store
+salida/
+*.m4a
+*.mp3
+*.wav
+*.mp4
